@@ -1,10 +1,10 @@
-# Boş Bırakma
+# Study Time
 
 [![Made with pollinations.ai](https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg)](https://pollinations.ai/?ref=badge)
 
 Sınıfını ve konunu yaz, optik formlu testini çöz, yanlışlarından yeni test çıksın.
 
-![Boş Bırakma sonuç ekranı](onizleme.jpg)
+![Study Time sonuç ekranı](onizleme.jpg)
 
 - 5. sınıftan AYT'ye kadar çoktan seçmeli 5 ya da 10 soru hazırlar.
 - Doğru, yanlış, boş ve net hesaplar; her sorunun çözümünü gösterir.
